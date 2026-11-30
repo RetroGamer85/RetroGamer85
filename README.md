@@ -1,21 +1,85 @@
-# 💫 About Me:
-I am a multimedia student and a young programmer who recently started learning HTML, CSS, and JS. I would like to create my own video game in the future, so I am learning C# and C++.
+<p align="center">
+  <img src="assets/banner.gif" alt="RetroGamer85 - Multimedia student and game dev" width="100%" />
+</p>
 
+<h2 align="center">&#128377;&#65039; About Me</h2>
 
-## 🌐 Socials:
-[![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://behance.net/mathyasAV) [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/retro_gamer64) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mathyas-amoros-vauclaire-253450358) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/u/Rst_89) [![Twitch](https://img.shields.io/badge/Twitch-%239146FF.svg?logo=Twitch&logoColor=white)](https://twitch.tv/retro_gamer85) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mathyas.amorosvauclaire@gmail.com) 
+<p align="center">
+  <b>Hi, I'm Mathyas &#128075;</b>
+</p>
 
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![OVH](https://img.shields.io/badge/ovh-%23123F6D.svg?style=for-the-badge&logo=ovh&logoColor=#123F6D) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe InDesign](https://img.shields.io/badge/Adobe%20InDesign-49021F?style=for-the-badge&logo=adobeindesign&logoColor=FF3366) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Adobe Lightroom Classic](https://img.shields.io/badge/Adobe%20Lightroom%20Classic-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom%20Classic&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Krita](https://img.shields.io/badge/Krita-203759?style=for-the-badge&logo=krita&logoColor=EEF37B) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&logo=Adobe%20XD&logoColor=#FF61F6) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white) ![Godot Engine](https://img.shields.io/badge/GODOT-%23FFFFFF.svg?style=for-the-badge&logo=godot-engine) ![Itch.io](https://img.shields.io/badge/Itch-%23FF0B34.svg?style=for-the-badge&logo=Itch.io&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white) ![AMD](https://img.shields.io/badge/AMD-%23000000.svg?style=for-the-badge&logo=amd&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![Battle.net](https://img.shields.io/badge/battle.net-%2300AEFF.svg?style=for-the-badge&logo=battle.net&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white) ![PlayStation Network](https://img.shields.io/badge/PSN-%230070D1.svg?style=for-the-badge&logo=Playstation&logoColor=white) ![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=for-the-badge&logo=riotgames&logoColor=white) ![Square Enix](https://img.shields.io/badge/SquareEnix-%23ED1C24.svg?style=for-the-badge&logo=SquareEnix&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=RetroGamer85&theme=dark&hide_border=true&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=RetroGamer85&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=RetroGamer85&theme=dark&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
+<p align="center">
+  I'm a multimedia student who enjoys mixing <b>code</b> and <b>design</b>.<br />
+  I work on the web with HTML, CSS, JavaScript and more, and I create visuals in 2D and 3D.<br />
+  My goal is to <b>make my own video game</b>, so I'm currently leveling up in <b>C#</b> and <b>C++</b>. &#127918;
+</p>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=RetroGamer85&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+<h2 align="center">&#128190; Languages</h2>
 
----
-[![](https://visitcount.itsvg.in/api?id=RetroGamer85&icon=0&color=0)](https://visitcount.itsvg.in)
+<table align="center">
+  <tr>
+    <td align="center" width="105"><img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/HTML.svg" alt="HTML" title="HTML" width="48" height="48" /><br /><sub><b>HTML</b></sub></td>
+    <td align="center" width="105"><img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/CSS.svg" alt="CSS" title="CSS" width="48" height="48" /><br /><sub><b>CSS</b></sub></td>
+    <td align="center" width="105"><img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/JavaScript.svg" alt="JavaScript" title="JavaScript" width="48" height="48" /><br /><sub><b>JavaScript</b></sub></td>
+    <td align="center" width="105"><img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/PHP-Dark.svg" alt="PHP" title="PHP" width="48" height="48" /><br /><sub><b>PHP</b></sub></td>
+    <td align="center" width="105"><img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/MySQL-Dark.svg" alt="SQL" title="SQL" width="48" height="48" /><br /><sub><b>SQL</b></sub></td>
+    <td align="center" width="105"><img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/NodeJS-Dark.svg" alt="Node.js" title="Node.js" width="48" height="48" /><br /><sub><b>Node.js</b></sub></td>
+    <td align="center" width="105"><img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/ThreeJS-Dark.svg" alt="Three.js" title="Three.js" width="48" height="48" /><br /><sub><b>Three.js</b></sub></td>
+  </tr>
+</table>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="center"><b>&#127918; Game development only</b></p>
+
+<table align="center">
+  <tr>
+    <td align="center" width="105"><img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/CS.svg" alt="C#" title="C#" width="48" height="48" /><br /><sub><b>C#</b></sub></td>
+    <td align="center" width="105"><img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/CPP.svg" alt="C++" title="C++" width="48" height="48" /><br /><sub><b>C++</b></sub></td>
+  </tr>
+</table>
+
+<h2 align="center">&#127912; Creative Software</h2>
+
+<table align="center">
+  <tr>
+    <td align="center" width="105"><img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos@main/logos/adobe-photoshop.svg" alt="Photoshop" title="Photoshop" width="48" height="48" /><br /><sub><b>Photoshop</b></sub></td>
+    <td align="center" width="105"><img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos@main/logos/adobe-illustrator.svg" alt="Illustrator" title="Illustrator" width="48" height="48" /><br /><sub><b>Illustrator</b></sub></td>
+    <td align="center" width="105"><img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos@main/logos/adobe-indesign.svg" alt="InDesign" title="InDesign" width="48" height="48" /><br /><sub><b>InDesign</b></sub></td>
+    <td align="center" width="105"><img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos@main/logos/adobe-premiere.svg" alt="Premiere Pro" title="Premiere Pro" width="48" height="48" /><br /><sub><b>Premiere Pro</b></sub></td>
+    <td align="center" width="105"><img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/Blender-Dark.svg" alt="Blender" title="Blender" width="48" height="48" /><br /><sub><b>Blender</b></sub></td>
+    <td align="center" width="105"><img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/Figma-Dark.svg" alt="Figma" title="Figma" width="48" height="48" /><br /><sub><b>Figma</b></sub></td>
+    <td align="center" width="105"><img src="https://cdn.simpleicons.org/krita/3BABFF" alt="Krita" title="Krita" width="48" height="48" /><br /><sub><b>Krita</b></sub></td>
+  </tr>
+</table>
+
+<h2 align="center">&#128126; Game Engines &amp; Frameworks</h2>
+
+<table align="center">
+  <tr>
+    <td align="center" width="105"><img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/UnrealEngine.svg" alt="Unreal Engine" title="Unreal Engine" width="48" height="48" /><br /><sub><b>Unreal Engine</b></sub></td>
+    <td align="center" width="105"><img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/Unity-Dark.svg" alt="Unity" title="Unity" width="48" height="48" /><br /><sub><b>Unity</b></sub></td>
+    <td align="center" width="105"><img src="https://github.com/phaserjs.png?size=96" alt="Phaser" title="Phaser" width="48" height="48" /><br /><sub><b>Phaser</b></sub></td>
+    <td align="center" width="105"><img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/RobloxStudio.svg" alt="Roblox Studio" title="Roblox Studio" width="48" height="48" /><br /><sub><b>Roblox Studio</b></sub></td>
+  </tr>
+</table>
+
+<h2 align="center">&#128736;&#65039; Dev Tools</h2>
+
+<table align="center">
+  <tr>
+    <td align="center" width="105"><img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/VSCode-Dark.svg" alt="VS Code" title="VS Code" width="48" height="48" /><br /><sub><b>VS Code</b></sub></td>
+    <td align="center" width="105"><img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/VisualStudio-Dark.svg" alt="Visual Studio" title="Visual Studio" width="48" height="48" /><br /><sub><b>Visual Studio</b></sub></td>
+    <td align="center" width="105"><img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/Rider-Dark.svg" alt="Rider" title="Rider" width="48" height="48" /><br /><sub><b>Rider</b></sub></td>
+    <td align="center" width="105"><img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/Github-Dark.svg" alt="GitHub" title="GitHub" width="48" height="48" /><br /><sub><b>GitHub</b></sub></td>
+  </tr>
+</table>
+
+<h2 align="center">&#128236; Let's Connect</h2>
+
+<p align="center">
+  <a href="https://behance.net/mathyasAV"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/behance/behance-original.svg" alt="Behance" title="Behance" width="40" height="40" /></a>&nbsp;&nbsp;
+  <a href="https://discord.gg/retro_gamer64"><img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/Discord.svg" alt="Discord" title="Discord" width="40" height="40" /></a>&nbsp;&nbsp;
+  <a href="https://linkedin.com/in/mathyas-amoros-vauclaire-253450358"><img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/LinkedIn.svg" alt="LinkedIn" title="LinkedIn" width="40" height="40" /></a>&nbsp;&nbsp;
+  <a href="https://reddit.com/user/Rst_89"><img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos@main/logos/reddit-icon.svg" alt="Reddit" title="Reddit" width="40" height="40" /></a>&nbsp;&nbsp;
+  <a href="https://twitch.tv/retro_gamer85"><img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos@main/logos/twitch.svg" alt="Twitch" title="Twitch" width="40" height="40" /></a>&nbsp;&nbsp;
+  <a href="mailto:mathyas.amorosvauclaire@gmail.com"><img src="https://cdn.jsdelivr.net/gh/tandpfun/skill-icons@main/icons/Gmail-Dark.svg" alt="Email" title="Email" width="40" height="40" /></a>&nbsp;&nbsp;
+</p>
